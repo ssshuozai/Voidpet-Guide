@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      ;(() => {
+        try {
+          const saved = localStorage.getItem('voidpet-theme')
+          const theme = saved === 'dark' ? 'dark' : 'light'
+          document.documentElement.dataset.theme = theme
+          document.documentElement.style.colorScheme = theme
+        } catch {
+          document.documentElement.dataset.theme = 'light'
+          document.documentElement.style.colorScheme = 'light'
+        }
+        try {
+          const savedLocale = localStorage.getItem('voidpet-locale')
+          const navLang =
+            (Array.isArray(navigator.languages) ? navigator.languages[0] : '') ||
+            navigator.language ||
+            ''
+          const locale =
+            savedLocale === 'en' || savedLocale === 'zh'
+              ? savedLocale
+              : /^en(?:-|_|$)/i.test(navLang.trim())
+                ? 'en'
+                : 'zh'
+          document.documentElement.dataset.locale = locale
+          document.documentElement.lang = locale === 'en' ? 'en' : 'zh-CN'
+        } catch {
+          document.documentElement.dataset.locale = 'zh'
+          document.documentElement.lang = 'zh-CN'
+        }
+      })()
+    </script>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%235648d9'/%3E%3Cpath d='M17 17h8l7 21 7-21h8L36 49h-8L17 17Z' fill='white'/%3E%3C/svg%3E"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Voidpet Guide · 非官方中文攻略工具站：宠物图鉴、装备图鉴、困难 Boss、关卡攻略、配队模拟器、仓库与伤害计算器。"
+    />
+    <title>Voidpet Guide · 非官方攻略工具站</title>
+    <style>#vp-boot-shell{color:#475569;background:#f6f7fb;justify-content:center;align-items:center;min-height:100dvh;font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;display:flex}html[data-theme=dark] #vp-boot-shell{color:#94a3b8;background:#0f1117}#vp-boot-card{background:#ffffffb8;border:1px solid #64748b38;border-radius:12px;align-items:center;gap:10px;padding:10px 16px;font-size:14px;display:inline-flex}html[data-theme=dark] #vp-boot-card{background:#181b24d9}#vp-boot-spin{border:2px solid #5648d93d;border-top-color:#5648d9;border-radius:999px;width:16px;height:16px;animation:.75s linear infinite vp-boot-rot}@keyframes vp-boot-rot{to{transform:rotate(360deg)}}</style>
+    <script type="module" crossorigin src="./assets/index-B5HEHkri.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-pP25SEvz.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-react-BoNgEdw-.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-ui-BNZQDms6.js">
+    <link rel="modulepreload" crossorigin href="./assets/data-codex-BeA9huNC.js">
+    <link rel="modulepreload" crossorigin href="./assets/content-C-nXSpGG.js">
+    <link rel="modulepreload" crossorigin href="./assets/badge-B8YOr56m.js">
+    <link rel="modulepreload" crossorigin href="./assets/icons-CP-LHFut.js">
+    <link rel="modulepreload" crossorigin href="./assets/scenario-DpLnuJ4S.js">
+    <link rel="modulepreload" crossorigin href="./assets/vault-BLDkmwEV.js">
+    <link rel="stylesheet" crossorigin href="./assets/content-Ct73bLwM.css">
+    <link rel="stylesheet" crossorigin href="./assets/badge-DV4gprVU.css">
+    <link rel="stylesheet" crossorigin href="./assets/icons-BaZM-ia5.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-CHcGRUVe.css">
+  </head>
+  <body>
+    <div id="root">
+      <div id="vp-boot-shell" role="status" aria-live="polite">
+        <div id="vp-boot-card">
+          <span id="vp-boot-spin" aria-hidden="true"></span>
+          <span>Voidpet Guide</span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
