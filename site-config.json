@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-17T11:35:56.508Z",
+  "globalMaintenance": {
+    "enabled": false,
+    "reason": {
+      "zh": "",
+      "en": ""
+    },
+    "estimatedRecovery": null
+  },
+  "announcement": {
+    "enabled": false,
+    "level": "info",
+    "dismissible": true,
+    "text": {
+      "zh": "",
+      "en": ""
+    },
+    "startsAt": null,
+    "endsAt": null
+  },
+  "pages": {
+    "home": {
+      "status": "open",
+      "reason": {
+        "zh": "",
+        "en": ""
+      },
+      "estimatedRecovery": null
+    },
+    "pets": {
+      "status": "open",
+      "reason": {
+        "zh": "",
+        "en": ""
+      },
+      "estimatedRecovery": null
+    },
+    "equipment": {
+      "status": "open",
+      "reason": {
+        "zh": "",
+        "en": ""
+      },
+      "estimatedRecovery": null
+    },
+    "bosses": {
+      "status": "open",
+      "reason": {
+        "zh": "",
+        "en": ""
+      },
+      "estimatedRecovery": null
+    },
+    "stages": {
+      "status": "open",
+      "reason": {
+        "zh": "",
+        "en": ""
+      },
+      "estimatedRecovery": null
+    },
+    "rankings": {
+      "status": "open",
+      "reason": {
+        "zh": "",
+        "en": ""
+      },
+      "estimatedRecovery": null
+    },
+    "team": {
+      "status": "open",
+      "reason": {
+        "zh": "",
+        "en": ""
+      },
+      "estimatedRecovery": null
+    },
+    "vault": {
+      "status": "open",
+      "reason": {
+        "zh": "",
+        "en": ""
+      },
+      "estimatedRecovery": null
+    },
+    "damage": {
+      "status": "open",
+      "reason": {
+        "zh": "",
+        "en": ""
+      },
+      "estimatedRecovery": null
+    }
+  },
+  "features": {
+    "loadoutSolver": {
+      "status": "open",
+      "reason": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "videoVerify": {
+      "status": "maintenance",
+      "reason": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "prepScreenshot": {
+      "status": "open",
+      "reason": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "vaultScreenshot": {
+      "status": "open",
+      "reason": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "shareLink": {
+      "status": "open",
+      "reason": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    "stageGuides": {
+      "status": "open",
+      "reason": {
+        "zh": "",
+        "en": ""
+      }
+    }
+  }
+}

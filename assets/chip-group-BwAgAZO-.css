@@ -1,0 +1,1 @@
+@layer theme,base;@layer components{:is([data-slot=chip-option],[data-slot=number-field] button,[data-slot=password-toggle],[data-slot=calendar] button,[data-slot=chart-legend-item],[data-slot=sort-button],[data-slot=stepper] button):active:not(:disabled):not([aria-disabled=true]){scale:var(--motion-press-scale)}}@layer utilities;
